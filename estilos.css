@@ -145,6 +145,21 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 20px 40px; }
 .t-reproductor:hover .avance { transform: scaleX(.85); }
 .t-reproductor:hover .cabezal { transform: translateX(64px); }
 
+/* Kibo: el taller de juegos. Cielo de juguete, bloques y una gota que salta, Fredoka */
+.t-kibo { --fondo: #fff4d6; --arte: #b9e4ff; --texto: #1a1530; --suave: #4d4566; --acento: #7a5cff; --sobre-acento: #fff; --letra: "Fredoka", sans-serif; --radio: 14px; }
+.t-kibo h3 { font-weight: 600; letter-spacing: -.01em; }
+.t-kibo .saltarin, .t-kibo .moneda { transform-box: fill-box; transform-origin: 50% 100%; }
+.t-kibo:hover .saltarin { animation: saltar 1.6s cubic-bezier(.3, 0, .3, 1) infinite; }
+@keyframes saltar {
+  0%, 100% { transform: translateY(0) scale(1.08, .92); }
+  12% { transform: translateY(0) scale(1); }
+  45% { transform: translateY(-30px) scale(.96, 1.05); }
+  78% { transform: translateY(0) scale(1); }
+}
+.t-kibo .moneda { transform-origin: center; }
+.t-kibo:hover .moneda { animation: girar 1.2s linear infinite; }
+@keyframes girar { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(.2); } }
+
 /* Cat Printer: papel térmico y máquina de escribir */
 .t-gato { --fondo: #fffdf6; --arte: #ebe5d6; --texto: #2a2723; --suave: #5b544a; --acento: #2a2723; --letra: "Courier Prime", monospace; }
 .t-gato h3 { font-weight: 700; letter-spacing: -.02em; }
