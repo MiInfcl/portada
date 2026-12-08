@@ -146,7 +146,7 @@ main { max-width: 1160px; margin: 0 auto; padding: 0 20px 40px; }
 .t-reproductor:hover .cabezal { transform: translateX(64px); }
 
 /* Kibo: el taller de juegos. Cielo de juguete, bloques y una gota que salta, Fredoka */
-.t-kibo { --fondo: #fff4d6; --arte: #b9e4ff; --texto: #1a1530; --suave: #4d4566; --acento: #7a5cff; --sobre-acento: #fff; --letra: "Fredoka", sans-serif; --radio: 14px; }
+.t-kibo { --fondo: #efeaff; --arte: #b9e4ff; --texto: #1a1530; --suave: #4d4566; --acento: #7a5cff; --sobre-acento: #fff; --letra: "Fredoka", sans-serif; --radio: 14px; }
 .t-kibo h3 { font-weight: 600; letter-spacing: -.01em; }
 .t-kibo .saltarin, .t-kibo .moneda { transform-box: fill-box; transform-origin: 50% 100%; }
 .t-kibo:hover .saltarin { animation: saltar 1.6s cubic-bezier(.3, 0, .3, 1) infinite; }
